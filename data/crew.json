@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-01T13:40:04Z",
+  "updated": "2026-12-02T13:43:39Z",
   "days": [
-    {
-      "date": "2026-11-18",
-      "haiku": 0,
-      "sonnet": 0,
-      "review": 0
-    },
     {
       "date": "2026-11-19",
       "haiku": 0,
@@ -83,14 +77,20 @@
       "date": "2026-12-01",
       "haiku": 5,
       "sonnet": 9,
-      "review": 16
+      "review": 17
+    },
+    {
+      "date": "2026-12-02",
+      "haiku": 0,
+      "sonnet": 1,
+      "review": 4
     }
   ],
   "week": {
-    "runs": 31,
-    "hours": 7,
-    "tools": 930,
-    "reviews": 17,
-    "returned": 1
+    "runs": 37,
+    "hours": 8,
+    "tools": 1071,
+    "reviews": 22,
+    "returned": 5
   }
 }

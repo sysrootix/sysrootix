@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-15T13:40:05Z",
+  "updated": "2026-12-17T13:54:45Z",
   "days": [
-    {
-      "date": "2026-12-02",
-      "haiku": 0,
-      "sonnet": 1,
-      "review": 4
-    },
-    {
-      "date": "2026-12-03",
-      "haiku": 0,
-      "sonnet": 0,
-      "review": 0
-    },
     {
       "date": "2026-12-04",
       "haiku": 0,
@@ -81,6 +69,18 @@
     },
     {
       "date": "2026-12-15",
+      "haiku": 0,
+      "sonnet": 0,
+      "review": 0
+    },
+    {
+      "date": "2026-12-16",
+      "haiku": 0,
+      "sonnet": 0,
+      "review": 0
+    },
+    {
+      "date": "2026-12-17",
       "haiku": 0,
       "sonnet": 0,
       "review": 0

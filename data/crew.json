@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-27T13:40:04Z",
+  "updated": "2026-12-28T13:40:04Z",
   "days": [
-    {
-      "date": "2026-12-14",
-      "haiku": 0,
-      "sonnet": 0,
-      "review": 0
-    },
     {
       "date": "2026-12-15",
       "haiku": 0,
@@ -81,6 +75,12 @@
     },
     {
       "date": "2026-12-27",
+      "haiku": 0,
+      "sonnet": 0,
+      "review": 0
+    },
+    {
+      "date": "2026-12-28",
       "haiku": 0,
       "sonnet": 0,
       "review": 0
